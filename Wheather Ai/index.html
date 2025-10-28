@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Telangana Weather Hub</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <h1>🌦 Telangana Weather Hub</h1>
+    <p class="tagline">Real-time Weather Across Telugu Districts</p>
+
+    <div class="input-section">
+      <select id="districtSelect">
+        <option value="">-- Select a District --</option>
+        <option>Hyderabad</option>
+        <option>Warangal</option>
+        <option>Karimnagar</option>
+        <option>Nizamabad</option>
+        <option>Khammam</option>
+        <option>Nalgonda</option>
+        <option>Mahabubnagar</option>
+        <option>Adilabad</option>
+        <option>Medak</option>
+        <option>Siddipet</option>
+        <option>Kamareddy</option>
+        <option>Mancherial</option>
+        <option>Jagtial</option>
+        <option>Vikarabad</option>
+        <option>Sangareddy</option>
+        <option>BhadradriKothagudem</option>
+      </select>
+      <button onclick="getWeather()">Show Weather</button>
+    </div>
+
+    <p id="error" class="error"></p>
+
+    <div id="weatherCard" class="card hidden">
+      <h2 id="cityName"></h2>
+      <p id="temperature"></p>
+      <p id="wind"></p>
+      <p id="description"></p>
+    </div>
+  </div>
+
+  <footer>
+    <p>Made with ❤️ by Vaibhav | Weather powered by Open-Meteo</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
